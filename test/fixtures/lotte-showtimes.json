@@ -1,0 +1,42 @@
+{
+  "IsOK": "true",
+  "PlaySeqs": {
+    "Items": [
+      {
+        "CinemaID": 1016,
+        "CinemaNameKR": "월드타워",
+        "MovieNameKR": "어벤져스: 둠스데이",
+        "ViewGradeNameKR": "12",
+        "FilmNameKR": "2D",
+        "SoundTypeNameKR": "돌비애트모스",
+        "AccompanyTypeNameKR": "4K",
+        "TranslationDivisionNameKR": "자막",
+        "IsBookingYN": "Y",
+        "BrandNm_KR": "1관 샤롯데 LASER",
+        "ScreenID": 1201,
+        "PlaySequence": 4,
+        "StartTime": "18:00",
+        "EndTime": "20:40",
+        "TotalSeatCount": 32,
+        "BookingSeatCount": 4,
+        "SequenceNoGroupNameKR": "일반"
+      },
+      {
+        "CinemaID": 1016,
+        "CinemaNameKR": "월드타워",
+        "MovieNameKR": "어벤져스: 둠스데이",
+        "ViewGradeNameKR": "12",
+        "FilmNameKR": "2D",
+        "IsBookingYN": "Y",
+        "BrandNm_KR": "1관 샤롯데 LASER",
+        "ScreenID": 1201,
+        "PlaySequence": 4,
+        "StartTime": "18:00",
+        "EndTime": "20:40",
+        "TotalSeatCount": 32,
+        "BookingSeatCount": 4,
+        "SequenceNoGroupNameKR": "일반"
+      }
+    ]
+  }
+}

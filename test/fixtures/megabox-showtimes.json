@@ -1,0 +1,26 @@
+{
+  "megaMap": {
+    "movieFormList": [
+      {
+        "brchNo": "1351",
+        "brchNm": "코엑스",
+        "theabExpoNm": "DOLBY CINEMA [Laser]",
+        "playStartTime": "18:50",
+        "playEndTime": "21:30",
+        "rpstMovieNm": "어벤져스: 둠스데이",
+        "rpstMovieNo": "26078700",
+        "moviePlayTime": "150",
+        "admisClassCdNm": "12세이상관람가",
+        "playKindNm": "2D Dolby / Infinity Vision&#40;자막&#41;",
+        "playTyCdNm": "일반",
+        "bokdAbleAt": "Y",
+        "brchBokdUnableAt": "N",
+        "restSeatCnt": 143,
+        "totSeatCnt": 378,
+        "boxoRank": 1,
+        "boxoBokdRt": 29.4,
+        "eventDivCdNm": "GV"
+      }
+    ]
+  }
+}

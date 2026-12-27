@@ -1,0 +1,26 @@
+{
+  "data": {
+    "regionInfo": [
+      {
+        "comCdval": "01",
+        "comCdvalNm": "서울"
+      },
+      {
+        "comCdval": "07",
+        "comCdvalNm": "부산/울산"
+      }
+    ],
+    "siteInfo": [
+      {
+        "regnGrpCd": "01",
+        "siteNo": "0074",
+        "siteNm": "CGV 왕십리"
+      },
+      {
+        "regnGrpCd": "07",
+        "siteNo": "0005",
+        "siteNm": "서면"
+      }
+    ]
+  }
+}

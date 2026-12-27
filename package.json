@@ -1,0 +1,17 @@
+{
+  "name": "@vescape-ai/korean-cinema-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "validate": "node scripts/validate-plugin.mjs",
+    "handshake": "node scripts/mcp-handshake.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1"
+  }
+}

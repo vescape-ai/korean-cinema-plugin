@@ -1,0 +1,24 @@
+{
+  "name": "korean-cinema",
+  "displayName": "한국 영화관 상영시간표 (CGV·메가박스·롯데시네마·씨네큐브)",
+  "version": "0.1.0",
+  "description": "CGV·메가박스·롯데시네마·씨네큐브 4사 공개 예매 엔드포인트에서 전국 극장 검색, 실시간 상영시간표·잔여석·영화 메타(관람등급·러닝타임·포맷·예매율)·예매 직행 링크를 로그인·API 키 없이 병렬 조회하는 무의존성 stdio MCP 서버와 스킬 플러그인.",
+  "author": {
+    "name": "Vescape"
+  },
+  "homepage": "https://github.com/vescape-ai/korean-cinema-plugin",
+  "repository": "https://github.com/vescape-ai/korean-cinema-plugin",
+  "license": "MIT",
+  "keywords": [
+    "korean-cinema",
+    "showtimes",
+    "cgv",
+    "megabox",
+    "lotte-cinema",
+    "cinecube",
+    "영화관",
+    "상영시간표"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

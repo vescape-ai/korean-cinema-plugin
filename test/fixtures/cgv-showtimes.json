@@ -1,0 +1,44 @@
+{
+  "data": [
+    {
+      "siteNo": "0074",
+      "siteNm": "CGV 왕십리",
+      "scnsNm": "1관 (Laser)",
+      "scnYmd": "20261227",
+      "movNm": "극장판 짱구는 못말려",
+      "prodNm": "극장판 짱구는 못말려(더빙)",
+      "movkndDsplNm": "2D",
+      "sbtdivNm": "더빙",
+      "cratgClsNm": "전체관람가",
+      "salsTznNm": "조조",
+      "scnsrtTm": "0930",
+      "scnendTm": "1120",
+      "rlMovStartTm": "0940",
+      "salEndTm": "0945",
+      "stcnt": "107",
+      "frSeatCnt": "17",
+      "cntlYn": "N",
+      "arthsYn": "N"
+    },
+    {
+      "siteNo": "0074",
+      "siteNm": "CGV 왕십리",
+      "scnsNm": "아트하우스 5관",
+      "scnYmd": "20261227",
+      "movNm": "유 캔 씨 에브리씽",
+      "prodNm": "유 캔 씨 에브리씽",
+      "movkndDsplNm": "2D",
+      "sbtdivNm": "자막",
+      "cratgClsNm": "15세이상관람가",
+      "salsTznNm": "일반",
+      "scnsrtTm": "1910",
+      "scnendTm": "2204",
+      "rlMovStartTm": "1920",
+      "salEndTm": "1925",
+      "stcnt": "80",
+      "frSeatCnt": "0",
+      "cntlYn": "N",
+      "arthsYn": "Y"
+    }
+  ]
+}
