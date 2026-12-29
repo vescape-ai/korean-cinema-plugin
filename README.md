@@ -48,12 +48,6 @@ codex plugin add korean-cinema@korean-cinema-plugin
 
 Codex CLI 안에서 `/plugins`로 설치할 수도 있으며, 설치 후 새 세션을 시작합니다.
 
-> **Codex CLI 제한 사항:** 루트 `mcp.json`이 Cursor용 `${CURSOR_PLUGIN_ROOT}`를 쓰므로 Codex 플러그인 설치만으로는 스킬만 로드되고 번들 stdio MCP 서버는 기동에 실패합니다. Codex에서 MCP 도구까지 쓰려면 저장소를 로컬에 받은 뒤 별도 이름으로 등록하세요.
->
-> ```bash
-> codex mcp add korean-cinema-local -- node /절대/경로/korean-cinema-plugin/mcp/server.mjs
-> ```
-
 ## 로컬 검증
 
 ```bash

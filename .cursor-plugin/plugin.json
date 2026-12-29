@@ -20,5 +20,5 @@
     "상영시간표"
   ],
   "skills": "./skills/",
-  "mcpServers": "./mcp.json"
+  "mcpServers": "./mcp.cursor.json"
 }
