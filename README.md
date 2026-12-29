@@ -25,6 +25,29 @@ CGV·메가박스·롯데시네마·씨네큐브 4사 공개 예매 엔드포인
 - **전국 동적 조회:** 하드코딩된 극장 목록 없이 4사 공개 극장 목록 API/페이지에서 전국 극장을 동적으로 탐색합니다.
 - **메가박스 TLS 보완 및 장애 격리:** 일부 리눅스 환경에서 간헐적으로 멈추는 메가박스 TLS 핸드셰이크를 hedged parallel request로 보완하며, 한 체인이 지연/실패해도 나머지 체인 결과는 `warnings`와 함께 정상 반환합니다.
 
+## 설치 (Claude Code · Codex CLI)
+
+### Claude Code
+
+```text
+/plugin marketplace add vescape-ai/korean-cinema-plugin
+/plugin install korean-cinema@korean-cinema-plugin
+```
+
+```bash
+claude plugin marketplace add vescape-ai/korean-cinema-plugin
+claude plugin install korean-cinema@korean-cinema-plugin
+```
+
+### Codex CLI
+
+```bash
+codex plugin marketplace add vescape-ai/korean-cinema-plugin
+codex plugin add korean-cinema@korean-cinema-plugin
+```
+
+Codex CLI 안에서 `/plugins`로 설치할 수도 있으며, 설치 후 새 세션을 시작합니다.
+
 ## 로컬 검증
 
 ```bash

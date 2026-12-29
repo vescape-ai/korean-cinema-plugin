@@ -5,7 +5,7 @@
       "type": "stdio",
       "command": "node",
       "args": [
-        "${CURSOR_PLUGIN_ROOT}/mcp/server.mjs"
+        "${PLUGIN_ROOT}/mcp/server.mjs"
       ]
     }
   }

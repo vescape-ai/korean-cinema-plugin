@@ -21,6 +21,7 @@ function readJson(filePath) {
 export async function validateManifests() {
   const plugin = readJson("plugin.json");
   const mcp = readJson("mcp.json");
+  const mcpCursor = readJson("mcp.cursor.json");
   const cursor = readJson(".cursor-plugin/plugin.json");
   const ajv = new Ajv2020({ allErrors: true, strict: false });
   const [pluginSchema, mcpSchema] = await Promise.all([
@@ -37,6 +38,9 @@ export async function validateManifests() {
   if (!validateMcp(mcp)) {
     errors.push(`mcp.json: ${ajv.errorsText(validateMcp.errors)}`);
   }
+  if (!validateMcp(mcpCursor)) {
+    errors.push(`mcp.cursor.json: ${ajv.errorsText(validateMcp.errors)}`);
+  }
   if (Object.hasOwn(plugin, "displayName")) {
     errors.push("plugin.json must not put displayName at the root");
   }
@@ -47,16 +51,30 @@ export async function validateManifests() {
   if (plugin.name !== cursor.name || plugin.version !== cursor.version) {
     errors.push("plugin.json and .cursor-plugin/plugin.json name/version mismatch");
   }
+  if (cursor.mcpServers !== "./mcp.cursor.json") {
+    errors.push('.cursor-plugin/plugin.json mcpServers must point to "./mcp.cursor.json"');
+  }
   const server = mcp.mcpServers?.["korean-cinema"];
   if (server?.type !== "stdio" || server.command !== "node") {
-    errors.push("mcp server must be stdio node");
+    errors.push("mcp.json server must be stdio node");
   }
-  if (JSON.stringify(server?.args) !== JSON.stringify(["${CURSOR_PLUGIN_ROOT}/mcp/server.mjs"])) {
-    errors.push("mcp args must use ${CURSOR_PLUGIN_ROOT}/mcp/server.mjs");
+  if (JSON.stringify(server?.args) !== JSON.stringify(["${PLUGIN_ROOT}/mcp/server.mjs"])) {
+    errors.push("mcp.json args must use ${PLUGIN_ROOT}/mcp/server.mjs");
   }
   const mcpText = JSON.stringify(mcp);
-  if (mcpText.includes("${PLUGIN_ROOT}") || mcpText.includes("${PLUGIN_DATA}")) {
-    errors.push("mcp.json must not use PLUGIN_ROOT or PLUGIN_DATA");
+  if (mcpText.includes("${CURSOR_PLUGIN_ROOT}") || mcpText.includes("${PLUGIN_DATA}")) {
+    errors.push("mcp.json must not use CURSOR_PLUGIN_ROOT or PLUGIN_DATA");
+  }
+  const cursorServer = mcpCursor.mcpServers?.["korean-cinema"];
+  if (cursorServer?.type !== "stdio" || cursorServer.command !== "node") {
+    errors.push("mcp.cursor.json server must be stdio node");
+  }
+  if (JSON.stringify(cursorServer?.args) !== JSON.stringify(["${CURSOR_PLUGIN_ROOT}/mcp/server.mjs"])) {
+    errors.push("mcp.cursor.json args must use ${CURSOR_PLUGIN_ROOT}/mcp/server.mjs");
+  }
+  const mcpCursorText = JSON.stringify(mcpCursor);
+  if (mcpCursorText.includes("${PLUGIN_ROOT}") || mcpCursorText.includes("${PLUGIN_DATA}")) {
+    errors.push("mcp.cursor.json must not use PLUGIN_ROOT or PLUGIN_DATA");
   }
   if (!existsSync("skills/korean-cinema-showtimes/SKILL.md")) {
     errors.push("missing skills/korean-cinema-showtimes/SKILL.md");
@@ -73,5 +91,5 @@ if (invokedDirectly) {
     for (const error of errors) console.error(error);
     process.exit(1);
   }
-  console.log("plugin.json, .cursor-plugin/plugin.json, and mcp.json are valid");
+  console.log("plugin.json, .cursor-plugin/plugin.json, mcp.json, and mcp.cursor.json are valid");
 }
